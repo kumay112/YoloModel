@@ -1,0 +1,7 @@
+ultralytics>=8.4.153
+torch==2.5.1
+torchvision==0.20.1
+numpy
+pillow
+matplotlib
+pyyaml

@@ -1,0 +1,23 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Datasets & training outputs
+2Ddata/
+dataset/
+yolo_dataset/
+runs/
+weights/
+
+# Binary, archive, and media files
+*.npy
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.pt
+*.onnx
+*.cache
